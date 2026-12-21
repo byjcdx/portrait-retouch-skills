@@ -1,0 +1,4 @@
+interface:
+  display_name: "celebrity_editorial"
+  short_description: "明星商业与舞台人像高级精修，保留身份真实感，改善肤色光影与艺术表达"
+  default_prompt: "使用 $celebrity-editorial 分析并精修这些人像，先确认问题与方案，再按原片处理肤色光影和细节，严格保留人物身份与摄影真实性。"

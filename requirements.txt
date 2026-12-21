@@ -1,0 +1,3 @@
+# Local compositor and offline tests. Pillow must include LittleCMS.
+numpy>=1.23
+Pillow>=10

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可控精修明星人像"
+  short_description: "原人物保护、精细蒙版、独立背景合成与逐像素校验，支持可关闭的肤色光影调整"
+  default_prompt: "使用 $controlled-celebrity-retouch 精修这些明星人像，保留原人物底层，以精细蒙版隔离背景，用可关闭的非生成式调整处理肤色光影，并完成合成与保护区校验。"
